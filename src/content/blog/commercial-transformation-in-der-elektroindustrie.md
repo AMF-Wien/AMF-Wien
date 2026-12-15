@@ -1,6 +1,8 @@
 ---
 title: "Commercial Transformation in der Elektroindustrie: Was der Auftragsaufschwung vom Vertrieb verlangt"
 excerpt: "Die deutsche Elektro- und Digitalindustrie meldet laut ZVEI seit rund anderthalb Jahren wieder steigende Aufträge. McKinsey zeigt, dass Wachstum im B2B-Vertrieb vor allem an Abläufen und Veränderungsarbeit hängt. Warum gerade jetzt der richtige Zeitpunkt ist, Vertrieb und Strategie gemeinsam neu aufzustellen."
+seoTitle: "Commercial Transformation in der Elektroindustrie"
+seoDescription: "Die Aufträge der Elektroindustrie steigen wieder. Warum jetzt der richtige Zeitpunkt ist, Vertrieb und Strategie neu aufzustellen: Daten von ZVEI und McKinsey."
 date: 2026-12-07
 draft: false
 ---

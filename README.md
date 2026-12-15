@@ -33,6 +33,8 @@ Neue Datei in `src/content/blog/` anlegen, z.B. `mein-artikel.md`:
 ---
 title: "Titel des Artikels"
 excerpt: "Kurzbeschreibung für die Vorschau-Kachel."
+seoTitle: "Kurzer Titel für Google, max. 49 Zeichen"
+seoDescription: "Beschreibung für Google, 150 bis 160 Zeichen."
 date: 2026-09-01
 draft: false
 ---
@@ -40,7 +42,8 @@ draft: false
 Text des Artikels in Markdown.
 ```
 
-Erscheint automatisch in der Blog-Übersicht und auf der Startseite (die 3 neuesten).
+Erscheint automatisch in der Blog-Übersicht und auf der Startseite (die 3 neuesten) sowie in der
+Sitemap. `seoTitle` und `seoDescription` sind optional; ohne sie gelten `title` und `excerpt`.
 
 ## Deployment (empfohlen: Vercel oder Netlify)
 

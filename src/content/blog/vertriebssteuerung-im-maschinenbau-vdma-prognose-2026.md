@@ -1,6 +1,8 @@
 ---
 title: "Vertriebssteuerung im Maschinenbau: Was die VDMA-Prognose 2026 für den Vertrieb bedeutet"
 excerpt: "Der VDMA erwartet für 2026 das vierte Produktionsminus in Folge, die Auftragseingänge ziehen aber an. Gartner zeigt, wie Käufer Vertrieb heute nutzen. Was das für Vertriebssteuerung im Maschinen- und Anlagenbau heißt."
+seoTitle: "Vertriebssteuerung im Maschinenbau: Prognose 2026"
+seoDescription: "Der VDMA erwartet 2026 das vierte Produktionsminus in Folge, doch die Aufträge ziehen an. Was das für die Vertriebssteuerung im Maschinen- und Anlagenbau heißt."
 date: 2026-11-03
 draft: false
 ---

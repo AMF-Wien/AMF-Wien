@@ -1,6 +1,7 @@
 ---
 title: "Warum Techniker:innen die besten Verkäufer:innen sein können — wenn man sie lässt"
 excerpt: "Fachwissen ist kein Hindernis für Vertrieb — es ist der stärkste Vertrauensvorschuss, den es gibt. Warum das Gespräch trotzdem oft an der falschen Stelle endet."
+seoTitle: "Techniker:innen als die besten Verkäufer:innen"
 date: 2026-08-12
 draft: false
 ---

@@ -1,6 +1,8 @@
 ---
 title: "Verkaufen erklärungsbedürftiger Produkte in der Labortechnik: Was Käufer heute vom Vertrieb erwarten"
 excerpt: "Die Labor- und Analysentechnik hat 2025 leicht an Umsatz verloren, der Inlandsmarkt am stärksten. Gleichzeitig zeigt Gartner, dass Käufer Vertrieb anders nutzen. Was das für Vertriebsleitung und Vertriebssteuerung bedeutet."
+seoTitle: "Vertrieb in der Labortechnik: Was Käufer erwarten"
+seoDescription: "Der Inlandsmarkt der Labortechnik schwächelt, Käufer informieren sich vorab. Was das für den Verkauf erklärungsbedürftiger Produkte und die Steuerung heißt."
 date: 2026-10-26
 draft: false
 ---

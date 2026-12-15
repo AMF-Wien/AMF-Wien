@@ -1,6 +1,8 @@
 ---
 title: "Gesprächsführung im technischen Vertrieb der Medizintechnik: Wenn Einkauf und Anwender unterschiedlich entscheiden"
 excerpt: "Die BVMed-Herbstumfrage 2026 zeigt steigende Umsätze, aber Druck auf Gewinne, unter anderem durch Bürokratie und Preisdruck von Einkaufsgemeinschaften. BCG beschreibt, wie sich der Medtech-Vertrieb verändert. Was das für Gesprächsführung und Vertriebssteuerung bedeutet."
+seoTitle: "Gesprächsführung im Vertrieb der Medizintechnik"
+seoDescription: "Umsätze steigen, Gewinne geraten unter Druck: Was die BVMed-Herbstumfrage 2026 und BCG für Gesprächsführung und Vertriebssteuerung in der Medizintechnik zeigen."
 date: 2026-11-30
 draft: false
 ---

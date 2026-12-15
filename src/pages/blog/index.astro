@@ -5,7 +5,10 @@ import { getCollection } from 'astro:content';
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
-<Layout title="Insights">
+<Layout
+  title="Vertrieb im technischen B2B: Insights"
+  description="Beiträge für Vertriebsleitung und Geschäftsführung in technischen Branchen. Mit Zahlen aus aktuellen Studien und Einordnung für Gespräch und Steuerung."
+>
   <section>
     <div class="section-head">
       <div class="kicker">Insights</div>

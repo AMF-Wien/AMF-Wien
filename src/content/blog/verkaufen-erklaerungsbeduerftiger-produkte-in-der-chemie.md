@@ -1,6 +1,8 @@
 ---
 title: "Verkaufen erklärungsbedürftiger Produkte in der Chemie: Warum ein gutes Produkt allein nicht mehr reicht"
 excerpt: "Der VCI spricht von einer Atempause statt Aufschwung, Gartner zeigt, dass Käufer KI-Recherche mit dem Vertrieb abgleichen. Was das für Vertriebssteuerung in der Chemie bedeutet."
+seoTitle: "Vertrieb erklärungsbedürftiger Produkte: Chemie"
+seoDescription: "Atempause statt Aufschwung: Was die VCI-Zahlen und das Käuferverhalten laut Gartner für Vertrieb und Vertriebssteuerung in der Chemie bedeuten. Mit Einordnung."
 date: 2026-11-09
 draft: false
 ---
